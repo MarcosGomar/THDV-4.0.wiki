@@ -3,6 +3,12 @@
 Nivel - Tutorial
 - Agregado Blocking
 - Agregado Texturas
+    - Suelo - Cesped
+    - Muros - Piedra
+    - Torre - Piedra
+    - Plataformas - Madera
+    - Enemigos - Material Rojo
+    - Jugador - Material Azul
 - Agregado Enemigo melé
 - Agregado Animación Movimiento de plataforma
 
@@ -10,12 +16,12 @@ Jugador
 - Agregado Movimiento WASD - Velocidad: (Insertar)
 - Agregado Movimiento Sprint con SHIFT - Velocidad: (Insertar)
 - Agregado Movimiento Salto con ESPACIO
+- Agregado Movimiento de Camara - Movimiento con mouse
 - Agregado Animación espada
-- Agregado Camara primera persona
+- Agregado Cámara primera persona
 - Agregado Lanzar ballesta - Se mantiene E cerca del cubo
 
 Enemigo
-- Agregado Lanzar ballesta - Se mantiene E cerca del cubo
 - Agregado Movimiento enemigo melé - Movimiento hacia la torre
 - Agregado Matar enemigo
 - Agregado Spawner enemigo
