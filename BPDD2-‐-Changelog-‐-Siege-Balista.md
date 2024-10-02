@@ -1,13 +1,13 @@
 Ver 0.1.0 - 1/10/2024
-- Agregado Blocking - tutorial
-- Agregado Texturas - tutorial
+- Agregado Blocking - Tutorial
+- Agregado Texturas - Tutorial
 - Agregado Movimiento WASD
 - Agregado Movimiento Sprint con SHIFT
 - Agregado Movimiento Salto con ESPACIO
-- Agregado Enemigo melé
+- Agregado Enemigo melé - Tutorial
 - Agregado Codigo - Lanzar ballesta - Se mantiene E cerca del cubo
 - Agregado Codigo - Movimiento enemigo - Movimiento hacia la torre
 - Agregado Codigo - Eliminar enemigo
 - Agregado Codigo - Spawner enemigo
 - Agregado Animación espada
-- Agregado Animación Movimiento de plataforma
+- Agregado Animación Movimiento de plataforma - Tutorial
