@@ -12,9 +12,10 @@ Jugador
 - Agregado Movimiento Salto con ESPACIO
 - Agregado Animación espada
 - Agregado Camara primera persona
+- Agregado Lanzar ballesta - Se mantiene E cerca del cubo
 
-Codigo
+Enemigo
 - Agregado Lanzar ballesta - Se mantiene E cerca del cubo
 - Agregado Movimiento enemigo melé - Movimiento hacia la torre
-- Agregado Eliminar enemigo
+- Agregado Matar enemigo
 - Agregado Spawner enemigo
