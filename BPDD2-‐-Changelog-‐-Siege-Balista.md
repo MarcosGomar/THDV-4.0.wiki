@@ -6,10 +6,10 @@ Nivel - Tutorial
     - Muros
     - Plataformas
 - Agregado Texturas
-    - Suelo - Cesped
-    - Muros - Piedra
-    - Torre - Piedra
-    - Plataformas - Madera
+    - Suelo - Cesped.png
+    - Muros - Piedra.png
+    - Torre - Piedra.png
+    - Plataformas - Madera.png
     - Enemigos - Material Rojo
     - Jugador - Material Azul
 - Agregado Enemigo melé
