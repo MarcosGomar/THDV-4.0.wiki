@@ -2,6 +2,9 @@
 
 Nivel - Tutorial
 - Agregado Blocking
+    - Suelo
+    - Muros
+    - Plataformas
 - Agregado Texturas
     - Suelo - Cesped
     - Muros - Piedra
