@@ -7,10 +7,11 @@ Nivel - Tutorial
 - Agregado Animación Movimiento de plataforma
 
 Jugador
-- Agregado Movimiento WASD
-- Agregado Movimiento Sprint con SHIFT
+- Agregado Movimiento WASD - Velocidad: (Insertar)
+- Agregado Movimiento Sprint con SHIFT - Velocidad: (Insertar)
 - Agregado Movimiento Salto con ESPACIO
 - Agregado Animación espada
+- Agregado Camara primera persona
 
 Codigo
 - Agregado Lanzar ballesta - Se mantiene E cerca del cubo
