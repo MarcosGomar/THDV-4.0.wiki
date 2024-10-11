@@ -1,3 +1,9 @@
+# Ver 0.1.1 - 11/10/2024
+- Agregado: Menú
+    - Titulo
+    - Opción jugar
+    - Opción salir
+
 # Ver 0.1.0 - 1/10/2024
 
 ## Nivel - Tutorial
@@ -17,9 +23,9 @@
 - Agregado Animación Movimiento de plataforma
 
 ## Jugador
-- Agregado Movimiento WASD - Velocidad: (Insertar)
-- Agregado Movimiento Sprint con SHIFT - Velocidad: (Insertar)
-- Agregado Movimiento Salto con ESPACIO
+- Agregado Movimiento WASD - Velocidad: 5
+- Agregado Movimiento Sprint con SHIFT - Velocidad: 9
+- Agregado Movimiento Salto con ESPACIO - Fuerza: 2
 - Agregado Movimiento de Camara - Movimiento con mouse
 - Agregado Animación espada
 - Agregado Cámara primera persona
