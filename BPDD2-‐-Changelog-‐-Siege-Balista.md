@@ -1,4 +1,13 @@
 # Ver 0.1.1 - 11/10/2024
+- Agregado: Menú de pausa
+    - Opción reanudar
+    - Opción volver al menú
+    - Opción salir del juego
+- Arreglo: Enemigos
+    - Ya poseen gravedad
+    - Ya se chocan con los objetos del escenario
+
+# Ver 0.1.1 - 11/10/2024
 - Agregado: Menú
     - Titulo
     - Opción jugar
