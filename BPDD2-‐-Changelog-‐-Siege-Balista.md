@@ -1,4 +1,4 @@
-# Ver 0.1.1 - 11/10/2024
+# Ver 0.1.2 - 14/10/2024
 - Agregado: Menú de pausa
     - Opción reanudar
     - Opción volver al menú
