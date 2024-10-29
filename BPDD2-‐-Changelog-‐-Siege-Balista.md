@@ -1,3 +1,17 @@
+# Ver 0.1.5 - 24/10/2024
+- Arreglo: Animación
+    - La animación de ataque ahora solo se activa al hacer click izquierdo
+
+# Ver 0.1.4 - 20/10/2024
+- Agregado: Escena
+    - Se ha agregado la escena "Book" la cual permite ver los tipos de armas de asedio, estadisticas base y si se encuentran en el prototipo o no (Solicitud de THDV para el uso de ScriptableObjects, muy probablemente será eliminado y los ScriptableObjects se usarán en otro elemento)
+
+# Ver 0.1.3 - 15/10/2024
+- Agregado: Daño
+    - El jugador recibe daño al colisionar con un enemigo
+    - La torre recibe daño al colisionar con un enemigo
+    - La torre enemiga recibe daño al disparar la Balista
+
 # Ver 0.1.2 - 14/10/2024
 - Agregado: Menú de pausa
     - Opción reanudar
