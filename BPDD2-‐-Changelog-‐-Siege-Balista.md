@@ -1,6 +1,6 @@
 # Ver 0.1.5 - 24/10/2024
 ## Arreglo: Animación
-    - La animación de ataque ahora solo se activa al hacer click izquierdo
+- La animación de ataque ahora solo se activa al hacer click izquierdo
 
 # Ver 0.1.4 - 20/10/2024
 ## Agregado: Escena
