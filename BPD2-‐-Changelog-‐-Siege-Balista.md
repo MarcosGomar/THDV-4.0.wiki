@@ -1,6 +1,12 @@
+# Ver 0.1.6 - 31/10/2024
+## Cambio: Codigo
+- La vida del jugador, la torre y el daño enemigo ahora utilizan ScriptableObjects
+
 # Ver 0.1.5 - 24/10/2024
-## Arreglo: Animación
+## Arreglo: UI
 - La UI ahora escala segun la pantalla en la build
+
+## Arreglo: Animación
 - La animación de ataque ahora solo se activa al hacer click izquierdo
 
 # Ver 0.1.4 - 20/10/2024
