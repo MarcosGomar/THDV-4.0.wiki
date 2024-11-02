@@ -1,4 +1,4 @@
-# Ver 0.1.6 - 31/10/2024
+# Ver 0.1.7 - 2/11/2024
 ## Arreglo: Modelo
 - Se ha insertado un modelo de magicavoxel para la ballesta
 - Se ha insertado un modelo de magicavoxel para la flecha de la ballesta
