@@ -1,10 +1,20 @@
 # Ver 0.1.6 - 31/10/2024
+## Arreglo: Modelo
+- Se ha insertado un modelo de magicavoxel para la ballesta
+- Se ha insertado un modelo de magicavoxel para la flecha de la ballesta
+- Se ha insertado un modelo de magicavoxel para los enemigos
+
+## Cambio: Codigo
+- El tiempo de spawner de los enemigos ahora utiliza scriptableObject
+
+# Ver 0.1.6 - 31/10/2024
 ## Cambio: Codigo
 - La vida del jugador, la torre y el daño enemigo ahora utilizan ScriptableObjects
 
 # Ver 0.1.5 - 24/10/2024
 ## Arreglo: UI
 - La UI ahora escala segun la pantalla en la build
+- Se ha agre Hud para identificar a los enemigos 
 
 ## Arreglo: Animación
 - La animación de ataque ahora solo se activa al hacer click izquierdo
