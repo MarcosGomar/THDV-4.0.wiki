@@ -3,6 +3,7 @@
 - Se ha insertado un modelo de magicavoxel para la ballesta
 - Se ha insertado un modelo de magicavoxel para la flecha de la ballesta
 - Se ha insertado un modelo de magicavoxel para los enemigos
+- Se ha insertado un modelo de magicavoxel para la espada
 
 ## Cambio: Codigo
 - El tiempo de spawner de los enemigos ahora utiliza scriptableObject
