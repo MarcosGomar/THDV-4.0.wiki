@@ -1,4 +1,4 @@
-# Ver 0.1.7 - 3/11/2024
+# Ver 0.1.8 - 3/11/2024
 ## Arreglo: HUD
 - Se ha agregado un mensaje para saber cuando puedes lanzar la balista
 
