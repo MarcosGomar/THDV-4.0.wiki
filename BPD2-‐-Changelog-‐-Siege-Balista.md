@@ -1,6 +1,8 @@
 # Ver 0.1.9 - 4/11/2024
 ## Cambio: Codigo
 - Se ha implementado ScriptableObject para los valores de la ballesta
+- El Enemigo ahora posee un LookAt para que el modelo apunte a la torre
+- El HUD del enemigo ahora posee un LookAt para que el texto indicador se muestre desde todos los ángulos posibles
 
 # Ver 0.1.8 - 3/11/2024
 ## Arreglo: HUD
