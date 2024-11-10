@@ -1,3 +1,6 @@
+# Ver 0.2.0 - 10/11/2024
+## Publicación: Itch.io: https://marcos-gomar-image-campus.itch.io/siege-balista
+
 # Ver 0.1.9 - 4/11/2024
 ## Cambio: Codigo
 - Se ha implementado ScriptableObject para los valores de la ballesta
